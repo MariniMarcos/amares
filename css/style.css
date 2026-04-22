@@ -232,6 +232,37 @@ h6,
         font-size: 30px;
         font-weight: 600;
     }
+
+    #terapiasgrupales .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #terapiasgrupales .col-lg-3 {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        margin-bottom: 15px;
+    }
+
+    #terapiasgrupales .classes-item {
+        width: 100%;
+    }
+}
+
+@media (min-width: 769px) {
+    #terapiasgrupales .row {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    #terapiasgrupales .col-lg-3 {
+        width: 35% !important;
+        max-width: 35% !important;
+        flex: 0 0 35% !important;
+    }
 }
 
 .header-carousel .owl-nav {
